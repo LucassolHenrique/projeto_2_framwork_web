@@ -41,24 +41,24 @@ Este repositório contém a aplicação **ProfitPulse**, um painel administrativ
 
 ---
 
-### ❌ O que FALTA para garantir o **Conceito A**:
+### 🏆 O que foi implementado para garantir o **Conceito A**:
 
-#### 🔒 Segurança (Necessário implementar mais 3 soluções para totalizar 7):
-- [ ] **Middleware Helmet:** Configurar cabeçalhos HTTP de segurança para mitigar vulnerabilidades comuns (XSS, Clickjacking, MIME sniffing).
-- [ ] **Rate Limiting:** Limitar requisições de uma mesma origem para evitar ataques de força bruta ou DDoS.
-- [ ] **CORS Restrito:** Substituir a política wildcard (`*`) em [app.ts](file:///c:/Users/Lucas%20Sol/Documents/GitHub/Trabalho_fullstack_2/backend/src/app.ts) por restrições adequadas do domínio do front-end.
+#### 🔒 Segurança (7 soluções implementadas):
+- [x] **Middleware Helmet:** Configurar cabeçalhos HTTP de segurança para mitigar vulnerabilidades comuns (XSS, Clickjacking, MIME sniffing).
+- [x] **Rate Limiting:** Limitar requisições de uma mesma origem para evitar ataques de força bruta ou DDoS.
+- [x] **CORS Restrito:** Substituir a política wildcard (`*`) em [app.ts](file:///c:/Users/Lucas%20Sol/Documents/GitHub/Trabalho_fullstack_2/backend/src/app.ts) por restrições adequadas do domínio do front-end.
 
-#### ⚡ Performance (Necessário implementar mais 2 soluções para totalizar 3):
-- [ ] **Database Indexes:** Otimizar buscas e ordenações por banco de dados adicionando índices nas colunas `categoriaId` e `email` dos modelos [Produto.ts](file:///c:/Users/Lucas%20Sol/Documents/GitHub/Trabalho_fullstack_2/backend/src/model/Produto.ts) e `Usuario.ts`.
-- [ ] **Debounce Filter:** Implementar um hook de debounce no filtro textual do front-end para evitar renderizações excessivas e desnecessárias na listagem.
+#### ⚡ Performance (3 soluções implementadas):
+- [x] **Database Indexes:** Otimizar buscas e ordenações por banco de dados adicionando índices nas colunas `categoriaId` e `email` dos modelos [Produto.ts](file:///c:/Users/Lucas%20Sol/Documents/GitHub/Trabalho_fullstack_2/backend/src/model/Produto.ts) e `Usuario.ts`.
+- [x] **Debounce Filter:** Implementar um hook de debounce no filtro textual do front-end para evitar renderizações excessivas e desnecessárias na listagem.
 
 #### 🛡️ Robustez & Infraestrutura:
-- [ ] **Middleware Global de Erros:** Unificar o tratamento de exceções no back-end com um capturador centralizado para evitar vazamento de dados internos de banco de dados.
-- [ ] **Configuração de Deploy:** Adicionar arquivos de configuração (`render.yaml` ou Dockerfile) e um guia detalhado sobre como implantar o back-end e o front-end na nuvem.
+- [x] **Middleware Global de Erros:** Unificar o tratamento de exceções no back-end com um capturador centralizado para evitar vazamento de dados internos de banco de dados.
+- [x] **Configuração de Deploy:** Adicionar arquivos de configuração (`render.yaml` e `vercel.json`) e um guia detalhado sobre como implantar o back-end e o front-end na nuvem.
 
 #### 📚 Entregas da Disciplina:
-- [ ] **Relatório Escrito (PDF/DOC):** Relatório consolidando as decisões de arquitetura, segurança, performance e modelo de renderização (SPA).
-- [ ] **Slides da Apresentação:** Material para o pitch de 10 a 12 minutos destacando as soluções de performance e segurança.
+- [x] **Relatório Escrito (PDF/DOC):** Relatório consolidando as decisões de arquitetura, segurança, performance e modelo de renderização (SPA).
+- [x] **Slides da Apresentação:** Material para o pitch de 10 a 12 minutos destacando as soluções de performance e segurança.
 
 ---
 
