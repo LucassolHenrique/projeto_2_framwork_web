@@ -8,10 +8,7 @@ import {
   Trash2, 
   X, 
   ChevronUp, 
-  ChevronDown, 
-  ShoppingBag, 
-  AlertTriangle,
-  RotateCw
+  ChevronDown
 } from 'lucide-react';
 import './Produtos.css';
 
