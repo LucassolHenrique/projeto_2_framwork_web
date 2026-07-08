@@ -97,3 +97,22 @@ O servidor estará rodando em `http://localhost:3000`.
    npm run dev
    ```
 O frontend estará acessível em `http://localhost:5173`.
+
+---
+
+## 🔑 4. Credenciais de Teste para Login
+
+Para testar a aplicação localmente ou em produção, utilize as seguintes credenciais cadastradas:
+
+*   **Administrador:**
+    *   **E-mail:** `admin@example.com`
+    *   **Senha:** `senha123`
+    *   **Cargo:** Admin (Acesso e edições totais)
+*   **Operador:**
+    *   **E-mail:** `operador@example.com`
+    *   **Senha:** `senha456`
+    *   **Cargo:** Operador (Cadastro e reajustes rápidos de produtos/categorias)
+*   **Visualizador:**
+    *   **E-mail:** `visualizador@example.com`
+    *   **Senha:** `senha789`
+    *   **Cargo:** Visualizador (Apenas leitura de tabelas e relatórios)
