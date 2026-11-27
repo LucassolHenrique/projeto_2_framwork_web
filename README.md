@@ -4,6 +4,13 @@ Este repositório contém a aplicação **ProfitPulse**, um painel administrativ
 
 ---
 
+## 🌐 Links da Aplicação em Produção (Deploy Real)
+
+*   **Frontend (Interface do Usuário):** [https://projeto-2-framwork-web.vercel.app](https://projeto-2-framwork-web.vercel.app)
+*   **Backend (API Rest):** [https://profitpulse-backend-7rpg.onrender.com](https://profitpulse-backend-7rpg.onrender.com)
+
+---
+
 ## 📋 1. Enunciados Oficiais dos Trabalhos
 
 ### 🔹 Trabalho 1: Desenvolvimento da API Back-end (REST)
@@ -116,3 +123,4 @@ Para testar a aplicação localmente ou em produção, utilize as seguintes cred
     *   **E-mail:** `visualizador@example.com`
     *   **Senha:** `senha789`
     *   **Cargo:** Visualizador (Apenas leitura de tabelas e relatórios)
+
